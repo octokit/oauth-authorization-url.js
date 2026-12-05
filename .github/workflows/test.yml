@@ -13,9 +13,8 @@ jobs:
     strategy:
       matrix:
         node_version:
-          - 20
-          - 22
           - 24
+          - 26
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
       - name: Use Node.js ${{ matrix.node_version }}
